@@ -150,6 +150,8 @@ public:
     bool reset();
 	void handle_quit( int sig );
 
+	void set_use_dtr_rts(bool enable) { is_use_dtr_rts = enable; }
+	bool get_use_dtr_rts() const { return is_use_dtr_rts; }
 private:
 
 	int  fd;
@@ -178,6 +180,7 @@ private:
 	int mav_channel;
 	int mav_ver;
 	int cnt=0;
+	bool is_use_dtr_rts = false;
 };
 
 

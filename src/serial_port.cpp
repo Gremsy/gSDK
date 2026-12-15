@@ -573,6 +573,11 @@ void Serial_Port::open_serial()
 #if ENABLE_DTR_RTS
 printf("Set DTR/RTS\n");
 	reset();
+#else
+	if(is_use_dtr_rts){
+		printf("Set DTR/RTS\n");
+		reset();
+	}
 #endif
     // --------------------------------------------------------------------------
     //   FOOTER
